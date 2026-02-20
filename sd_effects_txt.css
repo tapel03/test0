@@ -1,0 +1,35 @@
+/*tapel 20-02-2026*/
+body
+{
+    background-image:url("sd_backl .png") 
+    radial-gradient(closest-corner at 40% 70%, white 15%,value rgba(151, 151, 151, 0.5) 50%)
+    radial-gradient(closest-corner at 80% 40%, white 15%,value rgba(0, 0, 0, 0) 30%)
+    radial-gradient(closest-side at 10% 20%, white 20%,value rgba(0, 0, 0, 0) 40%);
+    background-color: rgb(151, 151, 151);
+    width: 100%;
+    border-right-style: solid;
+    border-left-style: solid;
+    border-color: blue;
+}
+
+h2
+{
+    color:rgb(21 1, 21 1 , 211);
+    
+}
+#portrait
+{
+    filter: drop-shadow(15 px) blur(5px) grayscale(0.7) opacity(0.6);
+    color: rgba(51 , 51, 51, 0.9);
+}
+
+img
+{
+    transform: rotateY(180deg);
+}
+
+footer
+{
+    border-top:2px;
+    border-color:rgb(171,171,171,171);
+}
